@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=New+Rocker&family=Noto+Serif+Khitan+Small+Script&family=Sevillana&display=swap');
+
+.new-rocker-regular {
+	font-family: "New Rocker", system-ui;
+	font-weight: 400;
+	font-style: normal;
+  }
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-image: url(https://images.pexels.com/photos/4183522/pexels-photo-4183522.jpeg?cs=srgb&dl=pexels-taryn-elliott-4183522.jpg&fm=jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow-x: hidden;
+}
+nav .dropdown-item{
+    transition: 0.5s;
+}
+
+nav .dropdown-item:hover{
+    background-color: lightskyblue;
+}
+.navbar-nav{
+    margin-left: 500px;
+}
+
+.contact{
+    width: 100%;
+    padding-top: 5%;
+}
+
+
+#wrapper{
+   width: 100%;
+   display:flex;
+   gap:2px;
+
+}
+ #container{
+    width: 50%;
+    background-color:rgba(255,255,255,0.4);
+    margin-left: 10%;
+     margin-top: 5%;
+     margin-bottom: 5%;
+    
+} 
+form {
+    width: 80%;
+    /* height: 500px; */
+    padding: 10px;
+    box-sizing: border-box;
+    margin: auto;
+    text-align: center; 
+    /* position: relative;
+    top: 5%; */
+}
+legend{
+    height: 40px;
+    color: black;
+    font-weight: bolder;
+    margin-top: 19px;
+    display: flex;
+    background-color: whitesmoke;   
+}
+.bhutan{
+    align-items: center;
+    justify-content: center;
+    
+}
+
+input {
+  border: none;
+} 
+
+h1 {
+  text-align: center;
+  color:whitesmoke;
+  font-family: fantasy;
+  text-shadow: 2px 2px 3px black;
+    
+}
+select{
+  width: 200px;
+  height: 30px;
+  text-align: center;
+  border: none;
+
+}
+textarea {
+    width: 430px;
+    /* height: 150px; */
+    margin: 10px auto;
+}
+.formIcon{
+    margin: 20px 10px;
+}
+
+#btn{
+    width: 100px;
+    padding: 5px;
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px;
+    font-weight: bold;
+    border: none;
+}
+#btn:hover{
+    transform: scale(1.1);
+    transition-duration: 1s;
+    color: crimson;
+    background-color:pink;
+    margin-top: 10px;
+}
+
+
+h4 {
+  color: whitesmoke;
+  font-weight: bolder;
+  text-align: center;
+   
+  
+}
+img {
+  width: 350px;
+}
+
+
+
+/*custom border  */
+
+i {
+  color: yellowgreen; 
+}
+#border-container{
+    width: 50%;
+    z-index: -1;
+}
+
+.border-container {
+    position: relative;
+    padding: 40px;
+    margin: 50px;
+    text-align: center;
+    
+        }
+
+
+.border-container::before,
+.border-container::after,
+.border-left,
+.border-right {
+    content: "";
+    position: absolute;
+    background-color: yellowgreen; 
+        }
+
+       
+.border-container::before {
+    top: 10px;
+    left: 0px; 
+    right: 70px;
+    height: 2px; 
+        }
+
+.border-container::after {
+    bottom: 10px;
+    left: 70px;
+    right: 0;
+    height: 1px; 
+        }
+
+        
+ .border-left {
+    top: 10px; 
+    bottom: 30px; 
+    left: 0;
+    width: 2px; 
+        }
+
+       
+ .border-right {
+    top: 30px; 
+    bottom: 10px;
+    right: 0;
+    width: 2px;
+        }
+
+h3{
+    color: white;
+}
+.map{
+    width: 100%;
+    height: 350px;
+    background-color: #0000ff;
+}
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+footer{
+	
+
+	background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(https://tandinbhutantravel.com/wp-content/uploads/2019/06/shutterstock_150230696.jpg);
+}
+
+@media screen and (max-width:480px){
+    
+    body{
+        margin: 0;
+        padding: 0;
+    }
+    .navbar-nav{
+		margin-left: 0px;
+	}
+
+    .navbar-brand{
+		position: relative;
+		right: 10px;
+	}
+
+    .contact{
+        width: 100%;
+        padding-top: 50%;
+    }
+    #wrapper{
+        /* background-color: yellow; */
+        width: 350px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin:0;
+        padding:0;
+        
+    }
+    
+    textarea {
+      width: 150px;
+    }
+    
+    #container{
+        width: 300px;
+        /* background-color: violet; */
+        margin-left: 0px;
+    }
+    input{
+        width: 100px;
+    }
+    
+    #border-container{
+        width: 90%;
+        padding: 5%;
+       
+
+    }
+    
+    .border-container{
+        position: relative;
+        left: 10px;
+        padding: 40px;
+        margin: 50px;
+        text-align: center;
+        
+    }
+    h3{
+        font-size: 10px;
+    }
+}
+
+
+

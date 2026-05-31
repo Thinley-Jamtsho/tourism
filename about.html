@@ -1,0 +1,568 @@
+
+      <!DOCTYPE html>
+      <html>
+        <head>
+          
+          
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+          <link rel="stylesheet" type="text/css" href="about.css" />
+          
+        </head>
+        <body >
+
+            <!-- header  -->
+    <nav class="navbar navbar-expand-lg bg-warning" style="box-shadow: 0px 3px 10px black; position: fixed; width: 100%; background-image: url('https://static.vecteezy.com/system/resources/previews/000/701/690/original/abstract-polygonal-banner-background-vector.jpg'); background-size: cover; z-index: 1;">
+      <div class="container-fluid">
+        <img src="./logos.png" style="width: 80px; height: 80px; border-radius: 50%; border: 3px solid black;" alt="">
+        <a class="navbar-brand" href="#"><span style="position: relative; left: 20px; font-family:'New Rocker', system-ui; font-size: 30px;">NEW FOCUS</span> <br> <span style="position: relative; left: 20px; font-size: 20px; font-weight: 600; bottom: 8px;">Tours & Treks </span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+
+              <a class="nav-link active dropdown-toggle" href="tourpackage.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Tour 
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="tourpackage.html">Packages</a></li>
+                <!-- <li><a class="dropdown-item" href="tourpackage.html">Trekking</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Festival Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Bird Watching</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Mountain Biking Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Eco-Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Photography</a></li> -->
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="placetoVist.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Place to Visit
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="placetoVist.html">Tours</a></li>
+                <!-- <li><a class="dropdown-item" href="placetoVist.html">River Rafting</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Waterfalls</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Nyes & Lhakhangs</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Festival</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Trekking and Camping</a></li> -->
+              </ul> 
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                About Us
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#aim">Mission & Values</a></li>
+                <li><a class="dropdown-item" href="#aboutcompany">About Company</a></li>
+                
+                <li><a class="dropdown-item" href="#topic">Team Member</a></li>
+                
+
+              </ul>
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-disabled="true" style="cursor: pointer;" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+          </div>
+<!--           
+      Button trigger modal
+      <button type="button" class="btn btn-info btn-outline-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop" style="width: 125px; border-radius: 20px;">
+        SignUp
+      </button> -->
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+<div class="modal-dialog">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h1 class="modal-title fs-5" id="staticBackdropLabel" style="text-align: center;">SIGNUP</h1>
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body">
+      
+      <form id="signUp">
+        <h6>Name:</h6>
+        <input id="inputName" type="text" required>  
+
+        <h6>Email:</h6>
+        <input id="mail" type="text" required>
+
+        <h6>Password:</h6>
+        <input id="password" type="password">
+
+        <h6>Date:</h6>
+        <input id="date" type="date">
+
+        <h6>Select your tour</h6>
+        <select name="" id="select">
+          <option value="">Cultural tour</option>
+          <option value="">River Rafting</option>
+          <option value="">Eco-lodge</option>
+        </select><br><br>
+
+        <button onclick="formShow()" style="width: 100px; border-radius: 20px;">Submit</button>
+      </form>
+      
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+    </div>
+  </div>
+</div>
+</div>
+      <!--  -->
+        </div>
+      </div>
+    </nav>
+
+  <!-- header end -->
+
+
+       
+
+      <!--     opening of  Mission and Values -->
+    <div id="about">
+     
+    <div class="container-1">
+   
+        <h1 id="moto">About Us</h1>
+       </div>
+      
+    
+    <!--     closing of Mission and Values -->
+           <h1 id= "aim">Our Mission-Vision and Values </h1>
+        <div id = "wrapper-1">
+
+        
+        <div class= "container-2"  style=" background-image:url(https://s1.it.atcdn.net/wp-content/uploads/2015/03/shutterstock_150230696.jpg);  background-size:cover;
+                                     " >
+            <div class= "color" style= "background-color:rgba(50, 50, 50, 0.5);">
+         <h1>MISSION</h1>
+         <div class= "icon"><i class="fa-solid fa-bullseye" style="color:crimson"></i></div>
+            </div>
+            </div>
+         
+              
+         <div class= "container-2"  style=" background-image:url(https://cdn.planespotters.net/21790/a5-jsw-druk-air-royal-bhutan-airlines-airbus-a319-115wl_PlanespottersNet_899197_3f27c3a101_o.jpg); background-size:cover;">
+             <div class= "color" style= "background-color:rgba(50, 50, 50, 0.5);">
+        <h1>VISION</h1>
+            <div class= "icon"><i class="fa-solid fa-eye-low-vision" style="color:blue"></i></div>
+                  </div>
+              </div>
+           
+        
+         <div class= "container-2"  style=" background-image:url(https://bhutan.com.au/wp-content/uploads/2025/11/Punakha_Flying_Farmhouse_Terrace_with_View_sml.jpg);  background-size:cover; ">
+             <div class= "color" style= "background-color:rgba(50, 50, 50, 0.5);">
+        <h1>VALUES</h1>
+             <div class= "icon"><i class="fa-regular fa-gem" style="color:gold"></i></div>
+                  </div>
+             </div>
+          
+           </div>
+        
+        <div id = inner-text>
+            <div class= write>
+             <p class= "content">"To provide unforgettable travel experiences that inspire and enrich the lives of our customers."</p>
+                
+                </div>
+            <div class= write>
+            <p class= "content">"To provide exceptional travel experiences that immerse visitors in the beauty and culture of Bhutan"</p>
+                </div>
+            <div class= write>
+           <p class= "content">"high-quality travel services while prioritizing customer satisfaction, integrity, innovation, sustainability, and excellence."</p>
+        </div>
+        </div>
+<!--     opening values -->
+    <div class="card-container">
+        <div class="box">
+                <img src="https://www.dailybhutan.com/pub_files/01020000689315/bhutan-strives-to-keep-up-with-4th-industrial-revolution-through-digitalization-in-tourism-industry_1371.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"> Integrity</h5>
+        <p class="card-text">Conducting business with honesty, transparency, and ethical standards.</p>
+      </div>
+        </div>
+            <div class="box">
+                 <img src="https://d27k8xmh3cuzik.cloudfront.net/wp-content/uploads/2018/10/shutterstock_3452555241.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title"> Excellence </h5>
+        <p class="card-text"> Striving for excellence in all aspects of the travel services provided.</p>
+      </div>
+    </div>
+            
+            <div class="box">
+                      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI-IB0OMcGIkpWH-TI1r8LCJAqTKTyedMaBQ&s" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Sustainability</h5>
+        <p class="card-text">Committing to environmentally friendly practices and supporting local communities.</p>
+      </div>
+            </div>
+            <div class="box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREAm7QSfkiQNlpk-dLYJVjoPQyns3LdDYiJQ&s" class="card-img-top" alt="..." />
+                <div class="card-body">
+        <h5 class="card-title">Customer Satisfaction</h5>
+        <p class="card-text"> Ensuring exceptional service and exceeding customer expectations.</p>
+                
+            </div>
+        </div>
+        
+            <div class="box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-LccP3f8w7LyQ71ZhVsgVVqcgXEV64ua1Qw&s" class="card-img-top" alt="..."/>
+                <div class="card-body">
+        <h5 class="card-title">Innovation</h5>
+        <p class="card-text">Embracing creativity and new ideas to enhance travel  </p>
+                
+            </div>
+        </div>
+                </div>
+        
+<!--         about company -->
+
+      <h2 id="aboutcompany" class ="heading">How our Company was found</h2>
+    <div id = "parallax2">
+        <div class= "about">
+         <p class="text">Our New Focus Tour Company was discovered by a group of adventurious travelers who was seeking a truely unique and immeisive experience in Bhutan.
+        We were enchanted  by the beauty of the Himalaya Kingdom and the rich cultural heritage of Bhutan. As we explore the hidden gems of our country, we realize the potential to share there extraordanery experiences with the world.
+        Thus, thhe Last Shangri-La Tour Company was born, dedicate to offering personalized and unforgattable journeys that capture the essence of Bhutan's mystical charm.we were recognized for our outstanding customer service and personalized approach, ensuring that each travaler's journey with us is truely unforgattable.we were recognized for our outstanding customer service and personalized approach, ensuring that each travaler's journey with us is truely unforgattable.</p>
+            </div>
+    </div>
+
+    <h2 class= "heading">Achivements of Bhutan Tourism</h2>
+    <div id = "parallax3">
+        <div class= "about">
+       <p class="text">Tourisam industery in bhutan had received the <b>"Best Sustainable Tourisam Award"</b> for it's commitment to promoting eco-friendly practices, supporting local communities, and preserving the natural beauty of Bhutan. This recognition hightlight our dedication to responsible tourisam and creating positive impact on environment and society.
+             Our Company aws also honored with <b>"Excellence in Cultural Immession Award"</b> for it's exceptional effort in providing traveler's with authentic experience that delev deep into Bhutan rich heritage and tradation. Additionally, we were recognized for our outstanding customer service and personalized approach, ensuring that each travaler's journey with us is truely unforgattable.</p>
+              </div>
+         
+    </div>
+        
+<!--         opening Key services -->
+          <h1 id= "service">Company Services</h1>
+    
+    <div class="container-3">
+      
+         
+        <div class="slide">
+           
+            <div class="item"
+                 style="background-image:url(https://www.thestupidbear.com/wp-content/uploads/2020/09/Punakha-Dzong-at-night.jpg);">
+              <div class="content">
+                <div class="name"> Monastry and Dzongs
+                 </div>
+                 <div class="des">Visiting tradational and iconic Dzongs and Monastry </div>
+                 <!-- <button>See More</button> -->
+                </div>        
+           </div>
+            
+            <div class="item"
+                 style="background-image:url(https://www.festivalsherpa.com/wp-content/uploads/2016/06/Bhutan-fest-by-www.idealtravelcreations.com_.jpg);">
+              <div class="content">
+                <div class="name"> Guiding Tours
+                 </div>
+                 <div class="des">Explore rich Cultural heritage </div>
+                 <!-- <button>See More</button> -->
+                </div>        
+           </div>
+            
+     <div class="item"
+                 style="background-image:url(https://www.nwrafting.com/wp-content/uploads/2010/02/Bhutan-Rafting-Trip.jpg);">
+              <div class="content">
+                <div class="name"> Trekking Adventures
+                 </div>
+                 <div class="des">Adventures in stunning Himalayas and Rivers </div>
+                 <!-- <button>See More</button> -->
+                </div>               
+        </div> 
+            
+             <div class="item"
+                 style="background-image:url(https://im.whatshot.in/img/2019/May/bhutanese-food-festival-marriott-suites-pune-cropped-1557485152.jpg);">
+              <div class="content">
+                <div class="name"> Bhutanese Cuisine
+                 </div>
+                 <div class="des">Experiencing delicious tradational food of bhutan </div>
+                 <!-- <button>See More</button> -->
+                </div>               
+        </div> 
+            
+             <div class="item"
+                 style="background-image:url(https://www.silverpineboutique.com/blog/images/post/image/Le%20Meridien%20Paro%20Riverfront.jpg);">
+              <div class="content">
+                <div class="name"> Homestays
+                 </div>
+                 <div class="des">Luxurious resorts and hotels </div>
+                 <!-- <button>See More</button> -->
+                </div>               
+        </div> 
+            
+            <div class="item"
+                 style="background-image:url(http://www.bhutanmindvacation.com/img/paths/assets/images/pages/Yoga-in-Bhutan.jpg/7dd40193f23b271b3609a676bc7b8c6b.jpg);">
+              <div class="content">
+                <div class="name"> Retreats and Meditation
+                 </div>
+                 <div class="des">Spritual retreats and Meditation practices</div>
+                 <!-- <button>See More</button> -->
+                </div>               
+        </div> 
+     </div>
+        
+        <div class="button">
+            <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+            <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        
+    </div>
+    
+
+    
+    
+ <!--     opening of CUSTOMER FOCUS     -->
+      <div class="container-fluid" style= "text-align:center; margin-top:20px; box-shadow:0px 0px 3px; position:relative; top:350px; ">
+         <h1 >Customer Focus</h1>
+          <p id="naka">Our team is dedicated to providing personalized and memorable experiences for every traveler. We prioritize understanding our customers' needs and preferences to tailor each tour to exceed their expectations.<p>
+         <hr> 
+        <div class="row" style= "height:600px;">
+            <div class="col-12 col-md-6 col-lg-3" >
+            
+                 <div class="card mx-auto " style="width: 18rem; background-color: rgba(255,255, 255, 0.5);">
+  <img src="https://dailybhutan.com/media/1342/local-foke-dance-3.jpg?width=571&height=382"  class="card-img-top" alt="..." >
+  <div class="card-body">
+    <h5 class="card-title text-center">Sustainable Practices</h5>
+      
+                  <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary mx-auto my-2" data-bs-toggle="collapse" href="#collapseExample" role="button" aria-expanded="false" aria-controls="collapseExample">
+    Read More
+  </a>
+
+</p>
+<div class="collapse" id="collapseExample" >
+  <div class="card card-body">
+    Our company prioritizes sustainable tourism practices to minimize environmental impact and support local communities, aligning with our customers' growing interest in responsible travel.
+  </div>
+</div>
+           
+    
+    
+  </div>
+</div>
+                
+                
+              </div>
+                 
+                         <div class="col-12 col-md-6 col-lg-3">
+            
+                 <div class="card mx-auto " style="width: 18rem;  background-color: rgba(255,255, 255, 0.5);">
+  <img src="https://www.asiaone.com/sites/default/files/original_images/Dec2020/20201202_hotel_ig.jpg" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Personalized Experiences</h5>
+
+       <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary mx-auto my-2" data-bs-toggle="collapse" href="#collapseExample1" role="button" aria-expanded="false" aria-controls="collapseExample1">
+    Read More
+  </a>
+
+</p>
+<div class="collapse" id="collapseExample1">
+  <div class="card card-body">
+   We strive to tailor each tour to meet the unique preferences and needs of our customers, ensuring a personalized and memorable journey.
+  </div>
+</div>
+      
+  </div>
+</div>
+                      </div>       
+                             
+                              <div class="col-12 col-md-6 col-lg-3">
+            
+                 <div class="card mx-auto " style="width: 18rem;  background-color: rgba(255,255, 255, 0.5);">
+  <img src="https://lh6.googleusercontent.com/EHmoJs-P0eh8m8AZ4LMxZTV5PGl1CChAwizP-JHicFW7wZhPoi4kyTjZh09U3-Q4UyNoB3TfvY4WCOpt12L_kCQ4lMTw_rolyTkiP_jpgnluDJlqVDIvgTuMD2ocKAW8b31AwxXy=s0" src= class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Exceptional Services</h5>
+   
+       <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary mx-auto my-2" data-bs-toggle="collapse" href="#collapseExample2" role="button" aria-expanded="false" aria-controls="collapseExample2">
+    Read More
+  </a>
+
+</p>
+<div class="collapse" id="collapseExample2">
+  <div class="card card-body">
+    Our dedicated team is committed to providing top-notch customer service, from the moment of booking until the end of the tour, to exceed customer expectations.
+  </div>
+</div>
+      
+  </div>
+</div>
+                               </div>   
+                                   <div class="col-12 col-md-6 col-lg-3">
+            
+                 <div class="card mx-auto " style="width: 18rem;  background-color: rgba(255,255, 255, 0.5);">
+  <img src="https://dailybhutan.com/pub_files/00030002555375/hotel-and-restaurant-association-of-bhutan-serve-as-a-platform-for-members-to-share-information-enhance-hospitality-skills-and-more_7258.jpg" src= class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-center">Responsiveness</h5>
+    
+       <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary mx-auto my-2" data-bs-toggle="collapse" href="#collapseExample3" role="button" aria-expanded="false" aria-controls="collapseExample3">
+    Read More
+  </a>
+
+</p>
+<div class="collapse" id="collapseExample3">
+  <div class="card card-body">
+   We value open communication and quick responses to customer inquiries, feedback, and concerns, ensuring a high level of customer satisfaction.
+  </div>
+</div>
+      
+  </div>
+</div>
+</div>
+            
+
+           
+ </div>
+        
+       
+    </div>
+
+<!-- closing of CUSTOMER FOCUS --> 
+        
+        <!-- team member     -->
+    <h1 id= "topic">OUR TEAM MEMBER </h1>
+  
+
+    <div id= "team">
+          
+        <div class= "info">
+          <h2 class= "name">Tenzin </h2>
+            <p>Manager</p>
+            <div class = "box-1">
+            <img src="https://cdn.vectorstock.com/i/1000v/42/61/business-man-icon-set-vector-34494261.jpg" />
+                  </div>
+          </div>  
+        
+
+        
+         <div class= "info">
+          <h2 class= "name">Tandin </h2>
+            <p>Tour Guide</p>
+            <div class = "box-1">
+            <img src="https://cdn.vectorstock.com/i/1000v/42/61/business-man-icon-set-vector-34494261.jpg" />
+                </div>
+        </div>
+        
+         <div class= "info">
+          <h2 class= "name"> Deki</h2>
+            <p>Customer Care</p>
+            <div class = "box-1">
+            <img src="https://cdn.vectorstock.com/i/1000v/42/61/business-man-icon-set-vector-34494261.jpg" />
+                </div>
+        </div>
+
+         <div class= "info">
+          <h2 class= "name">Karma</h2>
+            <p>Driver</p>
+            <div class = "box-1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzPRQ6LprnPzvvP-_vVO_nhSokwda8CMsnwQ&s" />
+                </div>
+        </div>
+        
+         <div class= "info">
+          <h2 class= "name"> Gyeltshen</h2>
+            <p>Marketing</p>
+            <div class = "box-1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzPRQ6LprnPzvvP-_vVO_nhSokwda8CMsnwQ&s" />
+                </div>
+        </div>
+         
+    </div>
+  </div>
+    <div id="details">
+        
+<!--     more details -->
+        
+        <div class= "detail">
+            <p> - oversees the overall operations of the company and strategic planning.
+               </p>
+            <p><i class="fa-solid fa-phone"></i>&ensp; 1770000</p>
+            <p><i class="fa-regular fa-envelope"></i>&ensp;tenz@gmail.com</p>
+        
+        </div>
+           <div class= "detail">
+            <p> 
+                  -Excellent communication, in-depth knowledge of Bhutan.
+                 <p><i class="fa-solid fa-phone"></i>&ensp; 17721720</p>
+            <p><i class="fa-regular fa-envelope"></i>&ensp;tenz@gmail.com</p>
+</p>
+        
+        </div>
+        
+                <div class= "detail">
+            <p>   - Responsible for addressing customer inquiries and ensuring customer satisfaction.
+
+                   <p><i class="fa-solid fa-phone"></i>&ensp; 17573967</p>
+            <p><i class="fa-regular fa-envelope"></i>&ensp;pemal5@gmail.com</p>
+</p>
+        
+        </div>
+        
+                <div class= "detail">
+            <p>  -  knowledge of local routes.<br>
+   - years of experience as a driver.</p>
+                        <p><i class="fa-solid fa-phone"></i>&ensp; 17309486</p>
+            <p><i class="fa-regular fa-envelope"></i>&ensp;kd588@gmail.com</p>
+        
+        </div>
+        
+                <div class= "detail">
+            <p>  - Handles the marketing strategies of the company and promoting tours.
+  </p>
+                     <p><i class="fa-solid fa-phone"></i>&ensp; 77828400</p>
+            <p><i class="fa-regular fa-envelope"></i>&ensp;dorjg@gmail.com</p>
+        
+        </div>
+       
+      </div>
+    </div>
+
+<div id = "icons">
+<div class= "ico">
+    <h4><i class="fa-brands fa-facebook"></i>&ensp;<i class="fa-brands fa-whatsapp"></i>&ensp;<i class="fa-brands fa-instagram"></i></h4>
+    </div>
+    
+    <div class= "ico">
+    <h4><i class="fa-brands fa-facebook"></i>&ensp;<i class="fa-brands fa-whatsapp"></i>&ensp;<i class="fa-brands fa-instagram"></i></h4>
+    </div>
+    
+    <div class= "ico">
+    <h4><i class="fa-brands fa-facebook"></i>&ensp;<i class="fa-brands fa-whatsapp"></i>&ensp;<i class="fa-brands fa-instagram"></i></h4>
+    </div>
+    
+    <div class= "ico">
+    <h4><i class="fa-brands fa-facebook"></i>&ensp;<i class="fa-brands fa-whatsapp"></i>&ensp;<i class="fa-brands fa-instagram"></i></h4>
+    </div>
+    
+    <div class= "ico">
+    <h4><i class="fa-brands fa-facebook"></i>&ensp;<i class="fa-brands fa-whatsapp"></i>&ensp;<i class="fa-brands fa-instagram"></i></h4>
+    </div>
+</div>
+   
+
+
+
+          <script type="text/javascript" src="about.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+          
+        </body>
+      </html>
+    

@@ -1,0 +1,576 @@
+
+      <!DOCTYPE html>
+      <html>
+        <head>
+          
+          
+          
+          <link rel="stylesheet" type="text/css" href="placetoVisit.css" />
+          
+          <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+          
+        </head>
+        <body >
+
+            <!-- header  -->
+    <nav class="navbar navbar-expand-lg bg-warning" style="box-shadow: 0px 3px 10px black; position: fixed; width: 100%; background-image: url('https://static.vecteezy.com/system/resources/previews/000/701/690/original/abstract-polygonal-banner-background-vector.jpg'); background-size: cover; z-index: 1;">
+      <div class="container-fluid">
+        <img src="./logos.png" style="width: 80px; height: 80px; border-radius: 50%; border: 3px solid black;" alt="">
+        <a class="navbar-brand" href="#"><span style="position: relative; left: 20px; font-family:'New Rocker', system-ui; font-size: 30px;">NEW FOCUS</span> <br> <span style="position: relative; left: 20px; font-size: 20px; font-weight: 600; bottom: 8px;">Tours & Treks </span></a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+            </li>
+
+            <li class="nav-item dropdown">
+
+              <a class="nav-link active dropdown-toggle" href="tourpackage.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Tour 
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="tourpackage.html">Packages</a></li>
+                <!-- <li><a class="dropdown-item" href="tourpackage.html">Trekking</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Festival Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Bird Watching</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Mountain Biking Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Eco-Tours</a></li>
+                <li><a class="dropdown-item" href="tourpackage.html">Photography</a></li> -->
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active dropdown-toggle" href="placetoVist.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Place to Visit
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="placetoVist.html">Tours</a></li>
+                <!-- <li><a class="dropdown-item" href="placetoVist.html">River Rafting</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Waterfalls</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Nyes & Lhakhangs</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Festival</a></li>
+                <li><a class="dropdown-item" href="placetoVist.html">Trekking and Camping</a></li> -->
+              </ul> 
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link active" href="about.html" role="button" data-bs-toggle="" aria-expanded="false">
+                About Us
+              </a>
+              <!-- <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="about.html">Mission & Values</a></li>
+                <li><a class="dropdown-item" href="about.html">About Company</a></li>
+                <li><a class="dropdown-item" href="about.html">Key Services</a></li>
+                <li><a class="dropdown-item" href="about.html">Team Member</a></li>
+                <li><a class="dropdown-item" href="about.html">Customer Focus</a></li>
+
+              </ul> -->
+            </li>
+            
+            <li class="nav-item">
+              <a class="nav-link active" aria-disabled="true" style="cursor: pointer;" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+          </div>
+          <!--  -->
+      <!-- Button trigger modal -->
+      <!-- <button type="button" class="btn btn-info btn-outline-dark" data-bs-toggle="modal" data-bs-target="#staticBackdrop" style="width: 125px; border-radius: 20px;">
+        SignUp
+      </button> -->
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+<div class="modal-dialog">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h1 class="modal-title fs-5" id="staticBackdropLabel" style="text-align: center;">SIGNUP</h1>
+      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+    </div>
+    <div class="modal-body">
+      
+      <form id="signUp">
+        <h6>Name:</h6>
+        <input id="inputName" type="text" required>  
+
+        <h6>Email:</h6>
+        <input id="mail" type="text" required>
+
+        <h6>Password:</h6>
+        <input id="password" type="password">
+
+        <h6>Date:</h6>
+        <input id="date" type="date">
+
+        <h6>Select your tour</h6>
+        <select name="" id="select">
+          <option value="">Cultural tour</option>
+          <option value="">River Rafting</option>
+          <option value="">Eco-lodge</option>
+        </select><br><br>
+
+        <button onclick="formShow()" style="width: 100px; border-radius: 20px;">Submit</button>
+      </form>
+      
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+    </div>
+  </div>
+</div>
+</div>
+      <!--  -->
+        </div>
+      </div>
+    </nav>
+
+  <!-- header end -->
+          
+<h1 id="fix">Destination</h1>
+    
+</div>
+    <div id = "container">
+        
+        <ul id = "filter-list">
+            
+            <li data-group = "0">Gallery of Tour</li>
+            
+            <li data-group = "1">Nyes & Lhakhangs</li>
+            
+            <li data-group = "2">Festival</li>
+            
+            <li data-group = "3">Treking & Camping</li>
+            
+             <li data-group = "4">Eco-Lodge</li>
+            
+             <li data-group = "5">River Rafting</li>
+            
+             <li data-group = "6">Waterfalls</li>
+        
+        
+        </ul>
+        
+        
+            <ul id = "card-gallery-wrapper">
+                
+                <li data-group = "1">
+                    
+                    <div class = "card">
+                        
+                        <img src="https://dragonkingdom.blog/wp-content/uploads/2019/09/img_0525.jpg?w=1024" />
+                        
+                        <label>Tandin Nye</label>
+                        <div class = "paraDiv">
+                          <p>Tamdrin Nye in Thimphu (pronounced wrongly as Tandin Nye), situated at an elevation of about 2600 mtrs. is one such pilgrimage site that is connected by road and lies not far from the city. It is one of the most sacred spots discovered by Khandro Yeshe Tsogyal as per the prophetic instruction of Guru Rinpoche.</p>
+                          </div>
+                    </div>
+                </li>
+                
+                
+                
+                
+                <li data-group = "1">
+              
+                    <div class = "card">
+                       
+                        <img src="https://www.heavenlybhutan.com/wp-content/uploads/2019/08/Chumphu-Nye.jpg" />
+                        
+                        <label>Chumphu Nye</label>
+                        <div class = "paraDiv">
+                          <p>It's a 5 hours walk from the road point. The Hike begins with the opening gate (Zee Go) formed by two standing rocks. There are many rocks and caves formation associated with Guru Rinpoche and each of it has story and its significance.</p>
+                        </div>
+                    </div>
+                </li>
+                
+                
+                
+                <li data-group = "1">
+                   
+                    <div class = "card">
+                       
+                        <img src="https://www.gobhutantours.com/wp-content/uploads/2019/05/Punakha-dzong-changangkha-lhakhang-bhutan.jpg" />
+                        
+                        <label>Changangkha Lhakhang</label>
+                        <div class = "paraDiv">
+                          <p>Changangkha Lhakhang is a compact temple complex located on the tip of a ridge that juts towards central Thimphu from the hills to the east. Founded in the 13th or 14th centuries, it is probably the oldest surviving temple in Thimphu.</p>
+                        </div>
+                    </div>
+                </li>
+                
+                
+                
+                
+                <li data-group = "1">
+                   
+                    <div class = "card">
+                       
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIwqJCNc72i8bH6chNiT5x9W3Eik5lRLaOFw&s"/>
+                        <label>Chimi Lhakhang</label>
+                        <div class = "paraDiv">
+                          <p>Chimi Lhakhang or Monastery or temple, is a Buddhist monastery in Punakha District, Bhutan located near Lobesa, it stands on a round hillock and was built in 1499 by the 14th Drukpa hierarch, Ngawang Choegyel, after the site was blessed by the "Divine Madman" the maverick saint Drukpa Kunley (1455 –1529) who built a chorten on the site.</p>
+                            </div>
+                    
+                    </div>
+                    
+                </li>
+                
+                
+                
+               
+                <li data-group = "2">
+                    
+                    <div class = "card">
+                
+                        <img src="https://www.consciousjourneys.com/wp-content/uploads/2015/05/Thimphu_Tsechu_2014-10-04_a-6.jpg" />
+                        
+                        <label>Thimphu Tsechu</label>
+                        <div class = "paraDiv">
+                          <p>Thimphu Tshechu starts on the 10th day of the 8th lunar month. The three-day religious event plays an important role in the lives of Bhutanese people as it is an opportunity for the Buddhist followers to immerse and cleanse themselves of the bad Karma and to remind them of what to make of their lives.</p>
+                       </div>
+                    </div>
+                </li>
+                
+                
+                
+                
+                <li data-group = "2">
+                    
+                    <div class = "card">
+                        
+                        <img src="https://www.remotelands.com/travelogues/app/uploads/2019/12/Laya.jpg" />
+                        
+                        <label>Royal Highlander Festival</label>
+                        <div class = "paraDiv">
+                          <p>The Royal Highlander festival was first introduced on 16th Of October in 2016 to mark the celebration of the birth of HRH the Gyalsey; 400 years of Shabdrung Rimpoche and the Rabjung (60 years cycle) birth year of Guru Rimpoche.</p>
+                        </div>
+                    </div>
+                </li>
+                
+                
+                
+                
+                <li data-group = "3">
+                    
+                    <div class = "card">
+                        
+                        <img src="https://www.firefoxtours.com/sites/default/files/styles/uvodni_obrazek_itinerar/public/media/bhutan_gallery/324.jpg" />
+                        
+                        <label>Jomolhari Treking</label>
+                        <div class = "paraDiv">
+                          <p>Trek</p>
+                        </div>
+                    </div>
+                </li>
+                
+                
+                
+                <li data-group = "3">
+                    
+                    <div class = "card">
+                       
+                        <img src="https://www.chhundu.com.bt/wp-content/uploads/2022/10/jomolhari-base-camp-trekking.jpg" />
+                        
+                        <label>Jomolhari Base Camp</label>
+                        <div class = "paraDiv">
+                         <p>Camping</p>
+                        </div>
+                    </div>
+                </li>
+                
+                
+                
+                <li data-group = "3">
+                    
+                    <div class = "card">
+                        <img src="https://gangteylodge.com/app/uploads/2022/12/blog-10.jpg" />
+                        
+                        <label>Phobjikha Valley</label>
+                        <div class = "paraDiv">
+                          <p>The valley houses one of the impressive ancient Buddhist monasteries in Bhutan known as Gangteng Monastery of the Nyingma sect in central Bhutan.</p>
+                       </div>
+                    </div>
+                    
+                    
+                </li>
+                
+                
+                <li data-group="4">
+                  
+                <div class="card">
+                    
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/e16962_11966d5821fd4369abb924403054cc28~mv2_d_3240_2160_s_2.webp" />
+                    <label>Yewong Eco-Lodge</label>
+                    
+                    <div class="paraDiv">
+                      <p>Set in 6 acres of forested land amidst apple orchards and 360 degree view of enchanting Paro valley, Yewong Eco Lodge exudes charm. Its relaxing atmosphere supported by traditional Bhutanese hospitality with dedicated lodge team ensures quality experience for esteemed guests.</p>
+                        </div>
+             
+                </div>
+                    
+                </li>
+                  
+                
+                
+                <li data-group="4">
+                
+                <div class="card">
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/panbangecolodge.jpg" />
+                    <label>Pangbang Eco-Lodge</label>
+                    
+                    <div class="paraDiv">
+                     <p>Panbang Ecolodge offers an open restaurant along the riverside. Some units feature a seating area or a balcony. Elephant safari, Rafting, Kayaking, Fishing and Missing ...</p>
+                    </div>
+                
+                </div>
+                    
+             </li>
+           
+
+            
+            
+            <li data-group="4">
+                
+                <div class="card">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/17/7d/66/5b/photo1jpg.jpg?w=700&h=-1&s=1" />
+                    <label>ABC Eco-Lodge</label>
+                    
+                     <div class="paraDiv">
+                      <p>Cutest lodges in the valley with breathtaking outdoor and view, sunset and sunrise. We even witnessed the white snow covered the valley for one day, so magical. Big spacious rooms and bathrooms, heater in the room and warm blankets during cold nights.</p>
+                     </div>
+                
+                </div>
+                    
+             </li>
+                
+                 <li data-group="5">
+                 
+                <div class="card">
+                   
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/photo_2024-07-30_14-19-42.jpg" />
+                    <label>Druk River Rafting</label>
+                     <div class="paraDiv">
+                      <p>Rafting and whitewater rafting are outdoor entertainment activities that use a boat or an unsinkable raft. It has different difficulty levels according to the current of the water in which the sport is done. It can be done solo but is more commonly done with groups and needs good teamwork to manage the water.</p>
+                     </div>
+                
+                </div>
+                   
+             </li>
+                
+                
+                <li data-group="5">
+                 
+                <div class="card">
+                   
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/photo_2024-07-30_14-19-42%20(2).jpg" />
+                    <label>White River Rafting </label>
+                    
+                     <div class="paraDiv">    
+                      <p>Rafting and whitewater rafting are recreational outdoor activities which use an inflatable raft to navigate a river or other body of water. This is often done on whitewater or different degrees of rough water. Dealing with risk is often a part of the experience. </p>
+                    </div>
+                
+                </div>
+                   
+             </li>
+            
+            
+            
+            
+              <li data-group="5">
+                 
+                <div class="card">
+                  
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/photo_2024-07-30_14-19-42%20(3).jpg" />
+                    <label>Drangme chu (RGP)-River Guide of Pangbang</label>
+                    
+                     <div class="paraDiv">
+                      <p>The Drangme Chhu is a beautiful river in Eastern Bhutan that eventually becomes the Manas Chhu and flows to India.Aue Kinlay fishing guide/trainer from TallPines Bhutan is here with his guest for catch and release fly fishing in DrangmeChhu, MangdeChhu and RoyamManasChhu!</p>
+                    </div>
+                
+                </div>
+                    
+             </li>
+                
+                
+                 <li data-group="6">
+                 
+                <div class="card">
+                    
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4rdGX92ucS1eYzKdVgyeWBK3zLd2ucOI9yZub5sGb1Ai6FyJj6sXlcoFsfPVO-nPm8RY&usqp=CAU" />
+                    <label>Basochhu water fall</label>
+                     
+                     <div class="paraDiv">
+                      <p>The Basochhu waterfall in Wangduephodrang is one of the highest waterfalls in Bhutan. Unfortunately, due to hydropower schemes the waterfall is visible for most of the six summer months almost in its full size.</p>
+                    </div>
+                
+                </div>
+                   
+             </li>
+            
+
+            
+            
+        
+         <li data-group="6">
+                 
+                <div class="card">
+                   
+                    <img src="https://app.bsd.education/res/621addd0-aba8-44fc-99a5-b326ddbb8733/IMG_7463.JPG" />
+                    <label>Namling waterfall</label>
+                    
+                     <div class="paraDiv">
+                      <p>On the Bumthang - Monggar highway, the Namling waterfall is one of the most spectacular to watch as it falls more than 1,500 meters beating against the hard vertical cliff with the water vanishing into foamy clouds of smoke far below the road.</p>
+                    </div>
+                
+                </div>
+                   
+             </li>
+        
+           
+           <li data-group="6">
+                 
+                <div class="card">
+                   
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfBJGyzSfiSd9xqEN5DOFcnBbOTQJGbPa6UQ&s" />
+                    <label>Twin Waterfall</label>
+                    
+                     <div class="paraDiv">
+                      <p> The popular twin waterfall of Panbang was our spot. This waterfall also known as Lailang Waterfall or Denling Waterfall is above Gomphu-Panbang</p>
+                    </div>
+                
+                </div>
+                   
+             </li>
+         
+            
+                
+                
+        </ul>
+    
+    </div>
+
+
+    <!-- footer -->
+    <div id="footerEnd">
+
+      <footer class="text-white text-center text-lg-start">
+        <!-- Grid container -->
+        <div class="container p-4">
+          <!--Grid row-->
+          <div class="row mt-4">
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-4">About company</h5>
+    
+              <p>
+                  Our new focus Tour Company was discovered by a group of adventurious travelers who was seeking a truely unique and immeisive experience in Bhutan. We were enchanted by the beauty of the Himalaya Kingdom and the rich cultural heritage of Bhutan.
+              </p>
+    
+            
+    
+              <div class="mt-4">
+                <!-- Facebook -->
+                <a type="button" class="btn btn-floating btn-warning btn-dark" href="">
+                  <i class="fab fa-facebook-f footerI"></i>
+                </a>
+                <!-- Dribbble -->
+                <a type="button" class="btn btn-floating btn-warning btn-dark">
+                  <i class="fas fa-envelope footerI"></i>
+                </a>
+                <!-- Twitter -->
+                <a type="button" class="btn btn-floating btn-warning btn-dark">
+                  <i class="fab fa-twitter footerI"></i>
+                </a>
+                <!-- Google + -->
+                <a type="button" class="btn btn-floating btn-warning btn-dark">
+                  <i class="fab fa-google-plus-g footerI"></i>
+                </a>
+                <!-- Linkedin -->
+              </div>
+            </div>
+            <!--Grid column-->
+    
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+              <!-- <h5 class="text-uppercase mb-4 pb-1">Search something</h5> -->
+    
+              <!-- <div class="form-outline form-white mb-4">
+                <input type="text" id="formControlLg" class="form-control form-control-lg">
+                <label class="form-label" for="formControlLg" style="margin-left: 0px;">Search</label>
+              <div class="form-notch"><div class="form-notch-leading" style="width: 9px;"></div><div class="form-notch-middle" style="width: 48.8px;"></div><div class="form-notch-trailing"></div></div></div> -->
+    
+              <ul class="fa-ul" style="margin-left: 1.65em;">
+                <li class="mb-3">
+                  <span class="fa-li">
+                    <i class="fas fa-home footerI"></i></span><span class="ms-2"> Bhutan</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li">
+                    <i class="fas fa-envelope footerI"></i></span><span class="ms-2">newfocus@example.com</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li">
+                    <i class="fas fa-phone footerI"></i></span><span class="ms-2">+ 01 234 567 88</span>
+                </li>
+                <li class="mb-3">
+                  <span class="fa-li">
+                    <i class="fas fa-print footerI"></i></span><span class="ms-2">+ 01 234 567 89</span>
+                </li>
+              </ul>
+            </div>
+            <!--Grid column-->
+    
+            <!--Grid column-->
+            <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+              <h5 class="text-uppercase mb-4">Opening hours</h5>
+    
+              <table class="table text-center text-white">
+                <tbody class="font-weight-normal">
+                  <tr>
+                    <td>Mon - Thu:</td>
+                    <td>8am - 9pm</td>
+                  </tr>
+                  <tr>
+                    <td>Fri - Sat:</td>
+                    <td>8am - 1pm</td>
+                  </tr>
+                  <tr>
+                    <td>Sunday:</td>
+                    <td>9am - 10pm</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <!--Grid column-->
+          </div>
+          <!--Grid row-->
+        </div>
+        <!-- Grid container -->
+    
+        <!-- Copyright -->
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+          © 2024 Copyright:
+          <a class="text-white" href="">newfocus.com</a>
+        </div>
+        <!-- Copyright -->
+      </footer>
+      
+    </div>
+     <!-- footer closing -->
+
+
+    
+    
+
+          
+          <script type="text/javascript" src="script.js"></script>
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+          
+        </body>
+      </html>
+    

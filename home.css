@@ -1,0 +1,462 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Boogaloo&family=Courgette&family=Kalam:wght@300;400;700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=New+Rocker&family=Noto+Serif+Khitan+Small+Script&family=Sevillana&display=swap');
+
+.new-rocker-regular {
+	font-family: "New Rocker", system-ui;
+	font-weight: 400;
+	font-style: normal;
+  }
+.courgette-regular {
+	font-family: "Courgette", cursive;
+	font-weight: 400;
+	font-style: normal;
+  }
+
+.bungee-spice-regular {
+	font-family: "Bungee Spice", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+  }
+
+body{
+    margin: 0;
+    padding: 0;
+	overflow-x: hidden;
+	background-image: linear-gradient(rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url("https://d27k8xmh3cuzik.cloudfront.net/wp-content/uploads/2017/08/32623e2b-9945-4c32-ad7c-3602b03f9072-originalkb6592.jpeg");
+    background-repeat: no-repeat;
+	/*  These three css properties makes the parallax scrolling effect  */
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+	
+}
+
+.navbar-nav{
+    margin-left: 400px;
+	line-height: 2;
+}
+
+nav .dropdown-item{
+    transition: 0.5s;
+}
+
+nav .dropdown-item:hover{
+    background-color: lightskyblue;
+}
+
+
+/* form */
+#signUp{
+	background-color: #f89b29;
+	padding: 10px;
+	line-height: 1.8;
+}
+
+#signUp input{
+	width: 300px;
+}
+/* form closed */
+
+
+#content{
+    width: 100%;
+    height: 600px;
+    background-image: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0,0.3)),url("https://wallpapercave.com/wp/wp1991389.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 130px;
+	
+}
+
+#content h1{
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+    font-size: 70px;
+    font-weight: 900;
+	font-family: "Bungee Spice", sans-serif;
+}
+#content p{
+    color: aliceblue;
+	justify-content: center;
+    text-align: justify;
+    padding: 15px;
+	line-height: 1.2;
+	font-size: 20px;
+	letter-spacing: 1.2;
+}
+
+/* #content button{
+    display: block;
+    margin: auto;
+} */
+
+/* closing of content */
+
+
+#contentTwo{
+    width: 100%;
+    display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	padding: 10px;
+	
+
+}
+.card-container {
+	width: 250px;
+	height: 250px;
+	position: relative;
+	border-radius: 10px;
+	/* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); */
+	overflow: hidden;
+	
+	margin: 10px;
+  }
+  
+  .cardX {
+	width: 100%;
+	height: 100%;
+	border-radius: inherit;
+	
+  }
+  
+  .cardX .front-content {
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+	
+  }
+  
+  .cardX .front-content p {
+	font-size: 20px;
+	font-weight: 700;
+	opacity: 1;
+	background: linear-gradient(-45deg, #0c0802 0%, #d2131c 100%);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	transition: all 0.6s cubic-bezier(0.20, 1, 0.320, 1);
+	z-index: -1;  
+	border: 1px solid black;	
+  }
+  .content img{
+	  width: 100%;
+	  object-fit: cover;
+	  height: 280px;
+  }
+  .cardX .content {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: linear-gradient(-45deg, #f89b29 0%, #ff0f7b 100% );
+	color: #e8e8e8;
+  
+  /*   pointer-events: none; */
+	transform: translateX(-94%);
+	transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+	z-index: -1;		
+  }
+  
+  .cardX .content .heading {
+	font-size: 20px;
+	font-weight: 700;
+	
+  }
+  
+  .cardX:hover .content {
+	transform: translateY(0);
+  }
+  
+  .cardX:hover .front-content {
+	transform: translateX(-20%);
+  }
+  
+  .cardX:hover .front-content p{
+	opacity: 0;
+  }
+
+
+
+
+
+/* content three */
+#carouselExampleCaptions{
+	width: 100%;
+	
+	margin: auto;
+}
+.w-100{
+    width: 100%;
+	
+    height: 550px;
+} 
+.carousel-inner{
+	z-index: -1;
+}
+#slider{
+	align-content: center;
+	width: 100%;
+	padding: 10px;
+	box-sizing: border-box;
+	border-top: 1px solid black;
+	
+}
+/*  */
+
+
+/* content four */
+.containerTen{
+	width: 100%;
+	/* height: 100vh; */
+	background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://www.lostwithpurpose.com/wp-content/uploads/2018/05/DSC02425.jpg');
+	background-position: center;
+	background-size: cover;
+	padding-left: 5%;
+	padding-right: 5%;
+	box-sizing: border-box;
+	display: flex;
+}
+.contentBhutan{
+	height: 500px;
+	/* 	 */
+	width: 50%;
+	margin: 5px;
+
+
+}
+.contentBhutan h1{
+	color: white;
+}
+.contentBhutan p{
+	color: white;
+	text-align: justify;
+}
+.contentBhutan1{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+.cardPic{
+	width: 250px;
+	height: 200px;
+	margin: 5px;
+	border: #e8e8e8 1px solid;
+	border-radius: 10px;
+	transition: 0.5s;
+}
+.cardPic:hover{
+	transform: translateY(-10px);
+	box-shadow: 0px 0px 5px white;
+	border: #e8e8e8 3px solid;
+}
+cardPicDown{
+	transition: 0.5s;
+}
+.cardPicDown:hover{
+	transform: translateY(10px);
+}
+
+
+
+.cardPic img{
+	width: 100%;
+	height: 100%;
+	border-radius: 10px;
+}
+
+
+/* .card1{
+	background-image: url(/maskdance.jpg);
+	
+}
+
+.card2{
+	background-image: url(/dance.jpg);
+}
+
+.card3{
+	background-image: url(/cusine.jpg);
+}
+
+.card4{
+	background-image: url(/Tashichho.jpg);
+}
+
+.card:hover{
+	transform: translateY(-10px	);
+} */
+/* content four closing of CSS */
+
+
+/* content five service */
+#outerService{
+	width: 100%;
+	text-align: center;
+	padding: 10px;
+}
+
+#service{
+	width: 100%;
+	/* height: 600px; */
+	/* background-color: yellow; */
+	margin: auto;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	
+	
+}
+#service h1{
+	text-align: center;
+	
+}
+#service i{
+	font-size: 60px;
+	transition: 0.5s;
+}
+#service i:hover{
+	transform: rotateY(-180deg);
+}
+
+
+.inner_service{
+	width: 200px;
+	background-color: hsl(0, 0%, 96%);
+	height: 200px;
+	padding: 30px 10px;
+	text-align: center;
+	margin: 10px;
+	
+	box-shadow: 0px 0px 5px black;
+	transition: 0.5s;
+}
+
+.inner_service:hover{
+	transform: scale(1.05);
+	box-shadow: 0px 3px 10px black;
+}
+.inner_service p {
+	color: #000;
+	
+}
+
+/* content five closing */
+
+
+
+/* footerEnd */
+footer{
+	
+
+	background-image: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),url(https://tandinbhutantravel.com/wp-content/uploads/2019/06/shutterstock_150230696.jpg);
+}
+.footerI{
+	color: yellowgreen; 
+  }
+
+
+@media screen and (max-width:760px) {
+
+	.navbar-nav{
+		margin-left: 0px;
+	}
+
+	.navbar-brand{
+		position: relative;
+		right: 10px;
+	}
+
+	#content{
+		width: 100%;
+		height: 600px;
+		background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url("ten.jpg");
+    	background-repeat: no-repeat;
+    	background-size: cover;
+   	    background-position: center;
+		
+	   
+	}
+
+	#content h1{
+		text-align: center;
+		color: white;
+		padding-top: 50px;
+		font-size: 40px;
+		font-weight: 900;
+		font-family: "Bungee Spice", sans-serif;
+		
+	}
+	
+	#content p{
+		color: aliceblue;
+		text-align: center;
+		text-align: justify;
+		padding: 15px;
+		line-height: 1;
+		font-size: 14px;
+	}
+	#slider{
+		align-content: center;
+		/* /* width: 100%; */
+		/* height: 200px; */
+		border-top: 1px solid black;
+		padding: 10px;
+		box-sizing: border-box;
+	}
+
+	.w-100{
+		width: 100%;
+		height: 250px;
+	}
+
+	.containerTen{
+		width: 100%;
+		/* height: 500px; */
+		background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url('https://www.lostwithpurpose.com/wp-content/uploads/2018/05/DSC02425.jpg');
+		background-position: center;
+		background-size: cover;
+		
+		box-sizing: border-box;
+		display: block;
+		
+		/* flex-wrap: wrap;
+	    justify-content: center; */
+	}
+	.contentBhutan{
+		height: 750px;
+		width: 100%;
+	}
+	.cardPic{
+		position: relative;
+		bottom: 150px;
+		width: 250px;
+		height: 200px;
+		margin: 10px;
+		border: #e8e8e8 1px solid;
+		border-radius: 10px;
+		
+	}
+	.cardPic img{
+		width: 100%;
+		height: 100%;
+		border-radius: 10px;
+		z-index: -1;
+	}
+	.ten{
+		margin-left: 60%;
+	}
+	
+}
