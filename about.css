@@ -486,7 +486,7 @@ h1 {
     width: 100%;
     background-color: lightgrey;
     border-image: fill 0 linear-gradient(#0001, #000);
-    margin: 10px 5px;
+    margin: 15px 5px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -510,7 +510,7 @@ h1 {
       
 }
 #team img {
-   width: 100%;
+    width: 100%;
     border-radius: 50%;
     border: 5px solid white;
     box-shadow: 0px 0px 5px black;
@@ -525,31 +525,31 @@ h1 {
 }
 #details{
     width: 100%;
-    
-    
     height: 300px;
     margin: 0px auto;
     display: flex;
     justify-content: center;
     align-items: center;
-      position: relative;
+    position: relative;
     top: 300px;
 }
 .detail{
     width: 220px;
     height: 250px;
-    margin: 10px  auto;
+    margin: 10px auto;
     background-color: rgba(255,255, 255, 0.8);
-        position: relative;
+    position: relative;
     bottom: 20px;
     padding: 10px;
     box-shadow: 0px 0px 3px black;
+    /* text-align: center; */
 }
 
 
 #more {
   display: none;
 }
+
 #information{
     width: 200px;
     height: 120px;
@@ -574,6 +574,7 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
+    text-align: center;
     /* color: #ffffff; */
 } 
 
